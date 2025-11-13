@@ -5,7 +5,7 @@ body {
     margin: 0;
     padding: 0;
   }
-  
+
   .container {
     width: 80%;
     max-width: 1000px;
@@ -15,12 +15,12 @@ body {
     border-radius: 8px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
   }
-  
+
   h1, h2 {
     color: #333;
     text-align: center;
   }
-  
+
   form input, form select, form button {
     width: 100%;
     padding: 10px;
@@ -28,42 +28,58 @@ body {
     border: 1px solid #ccc;
     border-radius: 4px;
   }
-  
+
   button {
     background-color: #4CAF50;
     color: white;
     cursor: pointer;
   }
-  
+
   button:hover {
     background-color: #45a049;
   }
-  
+
   table {
     width: 100%;
     border-collapse: collapse;
     margin-top: 20px;
   }
-  
+
   table th, table td {
     border: 1px solid #ddd;
     padding: 8px;
     text-align: left;
   }
-  
+
   table th {
     background-color: #f4f4f4;
   }
-  
+
   ul {
     list-style-type: none;
     padding: 0;
   }
-  
+
   ul li {
     padding: 10px;
     margin-bottom: 5px;
     background-color: #ffe6e6;
     color: #cc0000;
+  }
+
+  /* Estilos para o formulário de cadastro */
+  #cadastro {
+    display: none;
+    margin-bottom: 20px;
+  }
+
+  .link {
+    color: #007bff;
+    cursor: pointer;
+    text-decoration: underline;
+  }
+
+  .link:hover {
+    color: #0056b3;
   }
   

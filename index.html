@@ -20,28 +20,22 @@
         <span class="link" onclick="mostrarLogin()">Já tem conta? Faça login</span>
       </div>
 
-
-
-
-
     <h1>Controle de Estoque - Produtos de Limpeza</h1>
 
-    
     <section>
       <h2>Cadastrar Produto</h2>
-      <form id="formProduto">
-        <input type="text" id="nome" placeholder="Nome do produto" required />
-        <input type="text" id="marca" placeholder="Marca" required />
-        <input type="text" id="volume" placeholder="Volume" required />
-        <input type="text" id="tipo_embalagem" placeholder="Tipo de Embalagem" required />
-        <input type="text" id="aplicacao" placeholder="Aplicação (doméstica, industrial)" required />
-        <input type="number" id="estoque" placeholder="Estoque" required />
-        <input type="number" id="estoque_minimo" placeholder="Estoque Mínimo" required />
+      <form id="formProduto" action="/produtos" method="post">
+        <input type="text" id="nome" placeholder="Nome do produto" required name="nome"/>
+        <input type="text" id="marca" placeholder="Marca" required name="marca" />
+        <input type="text" id="volume" placeholder="Volume" required name="volume"/>
+        <input type="text" id="tipo_embalagem" placeholder="Tipo de Embalagem" required name="tipo_embalagem"/>
+        <input type="text" id="aplicacao" placeholder="Aplicação (doméstica, industrial)" required name="aplicacao"/>
+        <input type="number" id="estoque" placeholder="Estoque" required name="estoque" />
+        <input type="number" id="estoque_minimo" placeholder="Estoque Mínimo" required name="estoque_minimo" />
         <button type="submit">Cadastrar Produto</button>
       </form>
     </section>
 
-    <
     <section>
       <h2>Produtos Cadastrados</h2>
       <table id="tabelaProdutos">
@@ -59,10 +53,9 @@
       </table>
     </section>
 
-   
     <section>
       <h2> Movimentação</h2>
-      <form id="formMovimentacao">
+      <form id="formMovimentacao" action="/movimentacoes" method="post">
         <select id="produto_id" required>
           <option value="">Selecione o Produto</option>
         </select>
@@ -75,7 +68,6 @@
       </form>
     </section>
 
-  
     <section>
       <h2>Alertas de Estoque </h2>
       <ul id="alertas"></ul>
